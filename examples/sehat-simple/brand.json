@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "name": "SehatSimple",
+  "tagline": "Health knowledge in your language",
+  "audience": "Students and families",
+  "voice": "Clear, calm, evidence-led",
+  "colors": {
+    "primary": "#164e43",
+    "background": "#ffffff",
+    "accent": "#0d9488",
+    "text": "#18232e"
+  },
+  "font": "system-ui",
+  "language": "en",
+  "direction": "ltr"
+}
