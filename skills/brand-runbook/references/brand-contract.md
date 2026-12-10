@@ -1,0 +1,2 @@
+# Brand contract v1
+Store brand.json at the project root. See examples/sehat-simple/brand.json in the repository. Require schema_version=1, name, tagline, audience, voice, colors (primary, background, accent, text as six-digit hex), font, language and direction (ltr or rtl). Add approved logo paths and language variants as needed. Pass the contract and creative-brief.md to downstream agents; inspect their actual interfaces first.
