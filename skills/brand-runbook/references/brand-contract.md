@@ -1,2 +1,4 @@
 # Brand contract v1
+
+An optional `creator_direction` object carries approved editorial choices into the generated creative brief. Each value is plain text. For example, `{"pacing":"Stay with the demonstration until the outcome is visible.","framing":"Keep the presenter below the example during the opening."}`. Record the creator's own preferences for dress, language, source credits or sound here when supplied. Keep private avatar identifiers in the local production desk.
 Store brand.json at the project root. See examples/sehat-simple/brand.json in the repository. Require schema_version=1, name, tagline, audience, voice, colors (primary, background, accent, text as six-digit hex), font, language and direction (ltr or rtl). Add approved logo paths and language variants as needed. Pass the contract and creative-brief.md to downstream agents; inspect their actual interfaces first.
